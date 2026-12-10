@@ -1,0 +1,6 @@
+streamlit>=1.38.0
+pandas>=2.2.0
+openpyxl>=3.1.2
+pdfplumber>=0.11.0
+plotly>=5.22.0
+ollama>=0.3.0
